@@ -1,0 +1,17 @@
+package lab_1;
+import java.util.Scanner;
+public class add_two_numbers {
+	
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+    System.out.println("Enter Morning Shift Earning: ");
+    int morningShiftEarnings= sc.nextInt();
+    System.out.println("Enter Evening Shift Earnings : ");
+    int eveningShiftEarnings= sc.nextInt();
+    int  totalDailyEarnings= morningShiftEarnings+eveningShiftEarnings;
+    
+    
+    
+    System.out.println("The Total Daily Earning is : " +totalDailyEarnings );
+}
+}
